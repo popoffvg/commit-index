@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/scripts/refresh-bg.sh"
+            "command": "${CLAUDE_PLUGIN_ROOT}/scripts/bootstrap.sh"
           }
         ]
       }
