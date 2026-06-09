@@ -14,23 +14,35 @@ similar work so you can read their diffs and mimic the structure — cutting the
 
 ## Install
 
-### Via marketplace (recommended)
+**1. Add the marketplace and install the plugin** (in Claude Code):
 
 ```
-/plugin marketplace add ~/Documents/git/commit-index      # or the git URL
+/plugin marketplace add milaboratory/commit-index     # or a local path / git URL
 /plugin install commit-index@commit-index-marketplace
 ```
 
-### Set up the Python environment (once)
-
-The plugin runs in its own isolated venv. Requires [`uv`](https://docs.astral.sh/uv/).
+**2. Set up the Python environment** (once). The plugin runs in its own isolated
+venv; requires [`uv`](https://docs.astral.sh/uv/). `/plugin` shows the install
+path — run `setup.sh` from there (or from a clone):
 
 ```
-bash ~/.claude/plugins/<...>/commit-index/scripts/setup.sh
+bash <plugin-path>/scripts/setup.sh
 ```
 
-(After install, the plugin path is shown by `/plugin`. You can also run
-`scripts/setup.sh` from a clone.)
+**3. Tell it which repos to index** — in `~/.claude/settings.json`:
+
+```json
+{ "env": { "COMMIT_INDEX_REPOS": "backend:~/code/backend,web:~/code/web" } }
+```
+
+**4. Build the index:**
+
+```
+<plugin-path>/.venv/bin/python -m commit_index refresh
+```
+
+That's it — restart Claude Code. The `search_commits` tool and `find-commit-examples`
+skill are now active, and the index refreshes in the background each session.
 
 ## Configure which repos to index
 
