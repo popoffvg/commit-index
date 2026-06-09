@@ -1,0 +1,7 @@
+{
+  "name": "commit-index",
+  "version": "0.1.0",
+  "description": "Semantic search over git history. Finds past commits similar to a task to use as concrete implementation examples (search_commits MCP tool + find-commit-examples skill).",
+  "author": { "name": "Vitalii Popov" },
+  "keywords": ["git", "search", "commits", "examples", "cocoindex", "embeddings", "mcp"]
+}

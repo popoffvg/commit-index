@@ -1,0 +1,17 @@
+{
+  "name": "commit-index-marketplace",
+  "owner": { "name": "Vitalii Popov" },
+  "metadata": {
+    "description": "Marketplace for the commit-index plugin: semantic search over git history.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "commit-index",
+      "source": "./",
+      "description": "Semantic search over git history. Finds past commits similar to a task to use as concrete implementation examples (search_commits MCP tool + find-commit-examples skill).",
+      "version": "0.1.0",
+      "keywords": ["git", "search", "commits", "examples", "embeddings", "mcp"]
+    }
+  ]
+}

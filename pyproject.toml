@@ -1,0 +1,21 @@
+[project]
+name = "commit-index"
+version = "0.1.0"
+description = "Semantic search over git history to find example commits for a task"
+requires-python = ">=3.11"
+dependencies = [
+    "cocoindex[sentence-transformers]>=1.0.2,<1.1",
+    "sqlite-vec>=0.1.6",
+    "mcp>=1.2",
+    "numpy>=1.26",
+]
+
+[project.scripts]
+commit-index = "commit_index.__main__:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/commit_index"]

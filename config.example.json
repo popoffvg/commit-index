@@ -1,0 +1,10 @@
+{
+  "repos": [
+    { "name": "myrepo", "path": "~/code/myrepo" },
+    { "name": "backend", "path": "~/code/backend" }
+  ],
+  "model": "Snowflake/snowflake-arctic-embed-xs",
+  "max_commits": 2000,
+  "dump_dir": "~/.cache/commit-index",
+  "db_dir": "~/.local/state/commit-index/db"
+}
